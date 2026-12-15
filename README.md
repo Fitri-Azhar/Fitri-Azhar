@@ -8,7 +8,8 @@ AI & Machine Learning – Academic & side projects<br>
 
 ##### Current Focus
 
-<sup>Learning Python<br>
+<sup>Exploring Data Analyst<br>
+Strengthening my coding knowledge<br>
 Developing side projects to strengthen my portfolio </sup>
 
 ##### Tech Stack
