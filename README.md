@@ -1,5 +1,5 @@
 ##### Hi there
-<sup> I’m a Computer Science student at UiTM and currently an intern at Novutal Consulting Sdn Bhd.<br>
+<sup> I’m a Fresh Grraduate Computer Science student at UiTM.<br>
  I enjoy combining technology and creativity to build meaningful and user-focused digital experiences. </sup>
 
 ##### What I Do
